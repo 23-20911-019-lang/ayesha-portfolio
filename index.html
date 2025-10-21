@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayesha's Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      min-height: 100vh;
+    }
+    .left, .right {
+      flex: 1 1 300px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .left {
+      background-color: #000;
+      color: white;
+    }
+    .left h1 {
+      font-size: 32px;
+      color: #ffcc00;
+      margin-bottom: 20px;
+    }
+    .info p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .info span {
+      color: #00c6ff;
+      font-weight: bold;
+    }
+    .right {
+      background-color: #f0f0f0;
+      text-align: center;
+    }
+    .right h2 {
+      font-size: 28px;
+      color: #0072ff;
+      margin-bottom: 20px;
+    }
+    .right img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid #0072ff;
+      margin-bottom: 20px;
+    }
+    .right p {
+      font-size: 18px;
+      color: #333;
+      max-width: 400px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0072ff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #00c6ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>My Profile</h1>
+      <div class="info">
+        <p><span>Name:</span> Ayesha Imran</p>
+        <p><span>Contact No:</span> 0988877331</p>
+        <p><span>Email:</span> AyeshaImran709@gmail.com</p>
+      </div>
+    </div>
+    <div class="right">
+      <h2>About Me</h2>
+      <img src="https://via.placeholder.com/150" alt="Profile Picture"/>
+      <p>
+        Hi there..!<br>
+        I’m Ayesha Imran and I’m a Web Developer. I specialize in web design, web development, and branding.
+      </p>
+      <button onclick="alert('Thanks for visiting my Portfolio!')">Say Hello</button>
+    </div>
+  </div>
+</body>
+</html>
